@@ -1,0 +1,15 @@
+description: "Pure Go audio decoding, as a library and a command: FLAC, ALAC, MP3, Ogg Vorbis, WAV and DSD (experimental)"
+topics:
+  - alac
+  - audio
+  - cli
+  - codec
+  - decoder
+  - dsd
+  - flac
+  - go
+  - golang
+  - mp3
+  - pure-go
+  - vorbis
+  - wav
