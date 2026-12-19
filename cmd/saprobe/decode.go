@@ -22,7 +22,9 @@ import (
 	"io"
 	"os"
 
-	"github.com/mycophonic/primordium/filesystem/iox"
+	"go.farcloser.world/filesystem/iox"
+
+	primoiox "github.com/mycophonic/primordium/filesystem/iox"
 	alac "github.com/mycophonic/saprobe-alac"
 	dsd "github.com/mycophonic/saprobe-dsd"
 	flac "github.com/mycophonic/saprobe-flac"
@@ -350,7 +352,7 @@ func withOutput(output string, write func(io.Writer) error) error {
 		return fmt.Errorf("creating output file: %w", err)
 	}
 
-	file := iox.NewReadWriter(raw)
+	file := primoiox.NewReadWriter(raw)
 
 	if err = write(file); err != nil {
 		_ = file.Close()
