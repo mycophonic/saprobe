@@ -17,6 +17,7 @@ golangci:
               - github.com/mycophonic/saprobe/
               # The decoder's dependencies, each one a reviewed choice.
               - github.com/mycophonic/primordium # the shared primitives: filesystem, app
+              - go.farcloser.world/filesystem # iox.ReadSeeker, the input the decoders read
               - github.com/mycophonic/saprobe-alac # the codecs this umbrella decoder dispatches to
               - github.com/mycophonic/saprobe-dsd
               - github.com/mycophonic/saprobe-flac
