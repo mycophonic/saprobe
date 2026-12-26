@@ -12,7 +12,7 @@ require (
 	github.com/mycophonic/saprobe-dsd v1.0.0-rc1
 	github.com/mycophonic/saprobe-flac v1.0.0-rc2
 	github.com/mycophonic/saprobe-mp3 v0.1.0
-	go.farcloser.world/filesystem v0.1.0
+	go.farcloser.world/filesystem v0.2.0
 )
 
 require (
