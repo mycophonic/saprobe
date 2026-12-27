@@ -78,7 +78,7 @@ Our fork additionally provides:
 - 32 bits support
 - optimizations for the decoder (about 2x faster than upstream)
 
-For performance measurements, detailed format support and comparison with other tools, see [FLAC](https://github.com/mycophonic/saprobe-flac/blob/main/docs/FLAC.md).
+For performance measurements and a comparison with other decoders, see [performance](https://github.com/mycophonic/flac/blob/main/docs/performance.md) and [decoders](https://github.com/mycophonic/flac/blob/main/docs/decoders.md) in the fork.
 
 ### P0: ALAC
 
