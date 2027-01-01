@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/alecthomas/kong v1.17.0
-	github.com/containerd/nerdctl/mod/tigron v0.0.0-20261223113713-7eeafa7b35f5
+	github.com/containerd/nerdctl/mod/tigron v0.0.0-20261229025117-bbb6f712e393
 	github.com/jfreymuth/oggvorbis v1.0.6
 	github.com/mycophonic/agar v0.1.6
 	github.com/mycophonic/primordium v0.15.1
